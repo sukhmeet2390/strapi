@@ -1,0 +1,17 @@
+{
+  "name": "@strapi/plugin-audit-log",
+  "version": "1.0.0",
+  "description": "[Feature] Automated audit logging for Strapi content changes.",
+  "license": "MIT",
+  "author": {
+    "name": "Sukhmeet Singh",
+    "email": "abc@abc.com"
+  },
+  "strapi": {
+    "kind": "plugin",
+    "name": "audit-log",
+    "displayName": "Audit Log",
+    "description": "[Feature] Automated audit logging for Strapi content changes."
+  },
+  "main": "server/index.js"
+}

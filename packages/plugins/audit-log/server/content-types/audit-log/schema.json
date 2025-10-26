@@ -1,0 +1,44 @@
+{
+  "collectionName": "audit_logs",
+  "info": {
+    "singularName": "audit-log",
+    "pluralName": "audit-logs",
+    "displayName": "Audit Log",
+    "description": "Stores audit log entries for content changes"
+  },
+  "options": {
+    "draftAndPublish": false,
+    "timestamps": true
+  },
+  "attributes": {
+    "contentType": {
+      "type": "string",
+      "required": true,
+      "index": true
+    },
+    "recordId": {
+      "type": "string",
+      "required": true,
+      "index": true
+    },
+    "action": {
+      "type": "string",
+      "required": true,
+      "index": true
+    },
+    "user": {
+      "type": "string",
+      "index": true,
+      "description": "User ID"
+    },
+    "diff": {
+      "type": "json",
+      "description": "Changed fields or full payload depending on action type"
+    },
+    "timestamp": {
+      "type": "datetime",
+      "required": true,
+      "index": true
+    }
+  }
+}
